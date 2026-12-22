@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Качественный выгул сапог</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Маленькая прогулка по зимнему городу">
+<meta property="og:title" content="Качественный выгул сапог">
+<meta property="og:description" content="Маленькая прогулка по зимнему городу. Открывай с телефона">
+<!-- после выкладки замени SITE_URL на полный адрес страницы, со слешем в конце -->
+<meta property="og:url" content="https://lolpopwv45.github.io/y2ixydt96n/">
+<meta property="og:image" content="https://lolpopwv45.github.io/y2ixydt96n/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+@font-face{font-family:"Caveat";font-weight:400 700;font-display:swap;src:url(fonts/caveat-cyrillic-wght-normal.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Caveat";font-weight:400 700;font-display:swap;src:url(fonts/caveat-latin-wght-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+2122}
+@font-face{font-family:"Unbounded";font-weight:200 900;font-display:swap;src:url(fonts/unbounded-cyrillic-wght-normal.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Unbounded";font-weight:200 900;font-display:swap;src:url(fonts/unbounded-latin-wght-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+2122}
+@font-face{font-family:"Golos Text";font-weight:200 900;font-display:swap;src:url(fonts/golos-text-cyrillic-wght-normal.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Golos Text";font-weight:200 900;font-display:swap;src:url(fonts/golos-text-latin-wght-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+2122}
+/* Синий час в игрушечном городе: сиреневый снег, тёплые окна, один ягодный акцент (сапоги). Одна палитра для обеих тем. */
+:root{color-scheme:dark;--night:#12163a;--snow:#f3f1ff;--berry:#c2183f}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--night);color:var(--snow);font:17px/1.5 "Golos Text",system-ui,sans-serif;overflow:hidden;cursor:pointer;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none;touch-action:manipulation}
+canvas{position:fixed;inset:0;width:100%;height:100%;display:block;opacity:0;transition:opacity 1.6s ease}
+canvas.on{opacity:1}
+canvas#c{touch-action:none}
+.veil{position:fixed;inset:0;pointer-events:none;background:linear-gradient(#14174ab0,#14174a59 24%,#14174a00 42%),radial-gradient(120% 90% at 50% 55%,#0000 55%,#0b0e2a99)}
+main{position:fixed;left:0;right:0;top:0;padding:clamp(40px,9vh,96px) max(6vw,20px) 0;pointer-events:none;text-align:center}
+h1{margin:0 auto;max-width:15em;font:500 clamp(27px,6.6vw,50px)/1.16 "Unbounded","Golos Text",system-ui,sans-serif;text-wrap:balance;letter-spacing:-.01em;text-shadow:0 2px 18px #14174a}
+main p{margin:14px auto 0;max-width:30em;font-size:clamp(17px,2.4vw,20px);text-wrap:balance}
+main>*{transition:opacity .45s ease,transform .6s cubic-bezier(.2,.7,.2,1)}
+main.off>*{opacity:0;transform:translateY(8px)}
+nav{position:fixed;left:0;right:0;bottom:max(28px,5vh);display:flex;justify-content:center;transition:opacity .5s}
+nav.off{opacity:0;pointer-events:none}
+button{font:500 17px/1 "Golos Text",system-ui,sans-serif;min-height:52px;padding:0 28px;border:0;border-radius:26px;background:var(--snow);color:#23205a;cursor:pointer;box-shadow:0 10px 30px #0b0e2a80}
+#skip{background:#23205a99;color:var(--snow);margin-left:10px;padding:0 20px;box-shadow:none}
+[hidden]{display:none!important}
+button:active{transform:scale(.97)}
+button:focus-visible{outline:3px solid #ff9db0;outline-offset:4px}
+#fog{z-index:0;touch-action:none;transition:opacity .9s;pointer-events:none;cursor:crosshair}
+#fog.on{opacity:1;pointer-events:auto}
+main,nav,#phone{z-index:1}
+#clock{position:fixed;left:50%;bottom:max(7vh,36px);width:min(42vw,24vh,190px);transform:translate(-50%,60%) scale(.7);opacity:0;transition:transform .8s cubic-bezier(.2,1.3,.4,1),opacity .5s;pointer-events:none;filter:drop-shadow(0 12px 26px #0b0e2a99)}
+#clock.on{transform:translate(-50%,0);opacity:1}
+#phone{position:fixed;left:50%;top:54%;width:min(80vw,310px);height:min(60vh,480px);margin-left:calc(min(80vw,310px)/-2);margin-top:calc(min(60vh,480px)/-2);display:flex;flex-direction:column;border-radius:38px;border:9px solid #17162f;background:#e9e6fb;color:#23205a;overflow:hidden;cursor:default;box-shadow:0 0 0 2px #6f6cae,0 34px 80px #0b0e2acc,inset 0 0 0 1px #0002;transition:transform .9s cubic-bezier(.6,0,.3,1),opacity .6s;transform:rotate(-2.5deg)}
+#phone.off{transform:translateY(90vh) rotate(9deg);opacity:0;pointer-events:none}
+#phone header{display:grid;grid-template-columns:44px 1fr;column-gap:10px;align-items:center;padding:12px 14px 10px;background:#fff}
+#phone header span{grid-row:span 2;width:44px;height:44px;border-radius:50%;background:radial-gradient(circle at 50% 62%,#f0c3ab 0 30%,#0000 31%),radial-gradient(circle at 50% 46%,#7a5232 0 42%,#0000 43%),radial-gradient(circle at 50% 120%,#1d5a96 0 46%,#8fa3c9 47%)}
+#phone b{font-weight:500;line-height:1.2}#phone small{font-size:13px;color:#6a67a3;line-height:1.2}
+#chat{flex:1;overflow:auto;padding:14px 12px;display:flex;flex-direction:column;gap:8px;justify-content:flex-end}
+#chat p{margin:0;max-width:86%;padding:9px 13px;border-radius:18px;font-size:16px;line-height:1.35;background:#fff;align-self:flex-start;border-bottom-left-radius:6px;animation:pop .28s ease-out}
+#chat .me{align-self:flex-end;background:#c2183f;color:#fff;border-radius:18px;border-bottom-right-radius:6px}
+#chat i{display:inline-block;width:7px;height:7px;margin:5px 2px;border-radius:50%;background:#8a87c4;animation:blink 1s infinite}#chat i:nth-child(2){animation-delay:.16s}#chat i:nth-child(3){animation-delay:.32s}
+#chips{display:grid;gap:8px;padding:0 12px 16px;min-height:68px}
+#chips button{min-height:46px;padding:0 14px;border-radius:23px;font-size:16px;background:#23205a;color:#fff;box-shadow:none;animation:pop .3s ease-out}#chips button+button{background:#fff;color:#23205a;box-shadow:inset 0 0 0 2px #23205a}
+@keyframes pop{from{transform:translateY(8px) scale(.94);opacity:0}}@keyframes blink{50%{opacity:.25}}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<canvas id="c" aria-hidden="true"></canvas>
+<div class="veil"></div>
+<main id="talk" aria-live="polite">
+  <h1 id="say">Тебе сообщение</h1>
+  <p id="sub"></p>
+</main>
+<p class="sr" id="read" aria-live="polite"></p>
+<svg id="clock" viewBox="-52 -52 104 104" aria-hidden="true"><circle r="50" fill="#c2183f"/><circle r="46.5" fill="#fffaf2"/><g stroke="#23205a" stroke-linecap="round"><path d="M0-43V-35" transform="rotate(0)" stroke-width="3"/><path d="M0-42V-38.5" transform="rotate(30)" stroke-width="1.6"/><path d="M0-42V-38.5" transform="rotate(60)" stroke-width="1.6"/><path d="M0-43V-35" transform="rotate(90)" stroke-width="3"/><path d="M0-42V-38.5" transform="rotate(120)" stroke-width="1.6"/><path d="M0-42V-38.5" transform="rotate(150)" stroke-width="1.6"/><path d="M0-43V-35" transform="rotate(180)" stroke-width="3"/><path d="M0-42V-38.5" transform="rotate(210)" stroke-width="1.6"/><path d="M0-42V-38.5" transform="rotate(240)" stroke-width="1.6"/><path d="M0-43V-35" transform="rotate(270)" stroke-width="3"/><path d="M0-42V-38.5" transform="rotate(300)" stroke-width="1.6"/><path d="M0-42V-38.5" transform="rotate(330)" stroke-width="1.6"/></g><g id="hh"><path d="M0 6V-23" stroke="#23205a" stroke-width="5" stroke-linecap="round"/></g><g id="mm"><path d="M0 8V-35" stroke="#23205a" stroke-width="3" stroke-linecap="round"/></g><circle r="4" fill="#c2183f"/></svg>
+<canvas id="fog"></canvas>
+<section id="phone" aria-label="Переписка"><header><span></span><b>Паша</b><small>в сети</small></header><div id="chat" aria-live="polite"></div><div id="chips"></div></section>
+<nav id="nav" class="off"><button id="go" type="button">Сделать шаг</button><button id="skip" type="button" hidden>Пропустить</button></nav>
+
+<script src="three.min.js"></script>
+<script src="walk.js"></script>
+</body>
+</html>
